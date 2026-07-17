@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plastome-refiner"
+version = "0.2.0"
+description = "Reference-guided plastome completion from GetOrganelle scaffolds and paired short reads."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Jian He"}
+]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["plastome", "chloroplast", "GetOrganelle", "genome assembly"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "Operating System :: POSIX",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Bio-Informatics"
+]
+
+[project.optional-dependencies]
+dev = [
+  "build>=1.2.2",
+  "pytest>=8.0",
+  "ruff>=0.9",
+  "twine>=6.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/Jhe1004/plastome-refiner"
+Repository = "https://github.com/Jhe1004/plastome-refiner"
+Issues = "https://github.com/Jhe1004/plastome-refiner/issues"
+
+[project.scripts]
+plastome-refiner = "plastome_refiner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

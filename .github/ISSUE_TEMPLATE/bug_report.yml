@@ -1,0 +1,42 @@
+name: Bug report
+description: Report incorrect output, a failed run, or an installation problem.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not upload private or unpublished sequence data. A small synthetic reproducer is preferred."
+  - type: input
+    id: version
+    attributes:
+      label: plastome-refiner version
+      description: Output of `plastome-refiner --version`.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and parameters
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+      description: Include the complete error message and relevant log lines.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Python version, mapper, BLAST+, and SPAdes versions.
+    validations:
+      required: true

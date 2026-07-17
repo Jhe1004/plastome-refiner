@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use plastome-refiner, please cite the software and the associated article when available."
+title: "plastome-refiner"
+type: software
+authors:
+  - family-names: "He"
+    given-names: "Jian"
+version: 0.2.0
+date-released: 2026-07-17
+license: MIT
+repository-code: "https://github.com/Jhe1004/plastome-refiner"
+url: "https://github.com/Jhe1004/plastome-refiner"
+keywords:
+  - plastome
+  - chloroplast genome
+  - genome assembly
+  - GetOrganelle
